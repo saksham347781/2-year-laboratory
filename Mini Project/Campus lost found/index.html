@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Lost & Found</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Campus Lost & Found</h1>
+            <p>Helping students find their lost belongings</p>
+        </header>
+
+        <div class="stats">
+            <div class="stat-box">
+                <h2 id="lostCount">0</h2>
+                <p>Lost Items</p>
+            </div>
+
+            <div class="stat-box">
+                <h2 id="foundCount">0</h2>
+                <p>Found Items</p>
+            </div>
+        </div>
+
+        <div class="form-box">
+
+            <h2>Add Item Details</h2>
+
+            <input type="text" id="itemName" placeholder="Item name">
+
+            <input type="text" id="itemLocation" placeholder="Where was it lost/found?">
+
+            <select id="itemStatus">
+                <option value="Lost">Lost Item</option>
+                <option value="Found">Found Item</option>
+            </select>
+
+            <button id="addBtn">Add Item</button>
+
+        </div>
+
+        <div class="search-section">
+
+            <input type="text" id="searchInput" placeholder="Search an item...">
+
+            <select id="filterStatus">
+                <option value="All">All Items</option>
+                <option value="Lost">Lost Items</option>
+                <option value="Found">Found Items</option>
+            </select>
+
+        </div>
+
+        <h2 class="list-heading">Recently Added Items</h2>
+
+        <div id="itemList"></div>
+
+        <p id="emptyMessage">No items found.</p>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
